@@ -1,0 +1,29 @@
+# Binary trajectories and large simulation outputs
+*.bin
+
+# Compiled artifacts (Fortran / C / Python)
+*.obj
+*.o
+*.mod
+*.MOD64
+*.exe
+*.dll
+nve_md
+build/
+__pycache__/
+*.py[cod]
+*.nbc
+*.nbi
+
+# IDE / OS / LaTeX temporaries
+.vs/
+.vscode/
+*.user
+*.sln
+*.vfproj
+*.aux
+*.log
+*.out
+*.synctex.gz
+.DS_Store
+Thumbs.db
